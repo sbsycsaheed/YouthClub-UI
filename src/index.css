@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+/* Header height variable and anchor offset so clicked sections aren't hidden under the fixed header */
+:root {
+	--header-height: 4rem; /* matches h-16 (64px) */
+}
+
+/* Ensure native anchor navigation lands the section below the fixed header */
+section {
+	scroll-margin-top: var(--header-height);
+}
